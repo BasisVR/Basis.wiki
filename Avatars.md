@@ -68,19 +68,19 @@ _Do this for both files_
 
 _We will need to look into the URL to grab the information we need_
 
-Example:
-`https://drive.google.com/file/d/YourIDBringsAllTheLagToMyYard/view?usp=sharing`
-We want to copy the unique identifier inside of the URL, and add it to the following:
-`https://drive.google.com/uc?export=download&id=`
-Example:
+Example:<br>
+`https://drive.google.com/file/d/YourIDBringsAllTheLagToMyYard/view?usp=sharing`<br>
+We want to copy the unique identifier inside of the URL, and add it to the following:<br>
+`https://drive.google.com/uc?export=download&id=`<br>
+Example:<br>
 `https://drive.google.com/uc?export=download&id=YourIDBringsAllTheLagToMyYard`
 
-Do this for Bundle & Meta File.
+Do this for Bundle & Meta File.<br>
 **DO NOT UPLOAD YOUR GENERATED PASSWORD FILE OR SHARE IT**
 
-Load up Basis, open the menu select Avatars
-Paste the **Meta Link** into the Meta field.
-Paste the **Bundle Link** into the Bundle field.
+Load up Basis, open the menu select Avatars<br>
+Paste the **Meta Link** into the Meta field.<br>
+Paste the **Bundle Link** into the Bundle field.<br>
 Paste your **SUPER SECRET ENCRYPTED PASSWORD** into the Password field.
 
 Load!
