@@ -6,8 +6,8 @@ This page will help provide the mininum required things to do, in order to get a
 https://docs.unity3d.com/Manual/system-requirements.html
 
 # Installing Unity
-### Hub - https://unity.com/download
-### Standalone - https://unity.com/releases/editor/archive
+- Hub - https://unity.com/download
+- Standalone - https://unity.com/releases/editor/archive
 
 ## Compatible Unity Versions
 - As of today the latest compatible version of Unity 6 LTS is **6000.0.29f1**
