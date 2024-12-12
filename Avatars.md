@@ -1,6 +1,6 @@
 # Creating Your Avatar
-## Unity 6 (6000.0.29f1)
-- Open Unity Hub & Install 6000.0.xf1
+## Set up the Unity Editor
+- As per the [Getting Started](https://github.com/dooly123/Basis/wiki/Getting-Started#installing-unity) section for installing the Unity editor, please obtain the latest supported version required by the project.
 - Once Installed, go to Installs, click the Gear Icon of the one installed.
 - Select Add Modules
 - Add "Windows Build Support (IL2CPP)" to project via the "Add modules"
