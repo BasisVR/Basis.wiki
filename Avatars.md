@@ -1,21 +1,10 @@
 # Creating Your Avatar
 ## Set up the Unity Editor
-- As per the [Getting Started](https://github.com/dooly123/Basis/wiki/Getting-Started#installing-unity) section for installing the Unity editor, please obtain the latest supported version required by the project.
-- Once Installed, go to Installs, click the Gear Icon of the one installed.
-- Select Add Modules
-- Add "Windows Build Support (IL2CPP)" to project via the "Add modules"
-- Create a Universal 3D project.
+- As per the [Getting Started](https://github.com/dooly123/Basis/wiki/Getting-Started#installing-unity) section for installing the latest supported Unity editor version and acquiring the Basis framework.
+- Open Unity Hub and add an existing project, choose the extracted/cloned Basis project folder
+- Once the Unity Project has loaded, find 'Assets' | Inside 'Assets' right click any empty space and select 'Show in Explorer'
 - Copy in Avatar Files [FBX/Materials/etc]
-- Visit https://github.com/dooly123/Basis | Select 'Code' dropdown then **Download ZIP**.
-- Unpack ZIP to any folder or destination you like.
-- In Unity Project find 'Assets' | Inside 'Assets' right click any empty space and select 'Show in Explorer'
-
-_This should bring you to your projects folder where you will see a list of folders | Assets, Data, Images, etc_
-
-- Copy contents of the unpacked ZIP into this main folder, NOT the 'Assets' Folder.
-
-_It may prompt you to overwrite some data, do so_
-- Restart Unity Project if you haven't already
+- Bring back the Unity window and allow the import process to finish
 
 ## Animators & Eyes
 - Add Animator Component to Parent Object
