@@ -10,6 +10,27 @@
   - Import a .unity package containing your files, from the Assets menu, Import Package > Custom Package
 - Bring back the Unity window and allow the import process to finish
 
+## Import Model
+- Find the location of your Avatar model (usually provided in .FBX format).
+- Click the file and then navigate to the 'Model' section of the Import Settings window.
+- Ensure that 'Red/Write' and 'Legacy Blend Shape Normals' are selected as below.
+
+![image](https://github.com/user-attachments/assets/dd36dce1-2f95-4f78-a71c-88910c62adfb)
+
+- Navigate to the 'Rig' section of the Import Settings window.
+- Click the 'Animation Type' drop-down menu and select 'Humanoid', press 'Apply' as shown below.
+
+![image](https://github.com/user-attachments/assets/5268a6d0-c475-4b95-836a-412d981d83e9)
+
+- Afterward the 'Configure' button above 'Apply' is now selectable, click this and then check your bone mappings.
+
+![image](https://github.com/user-attachments/assets/4918e91e-33f6-4221-87e9-719ff99e3579)
+
+- This should show all mandatory bones as selected, make sure this looks correct for your Armature.
+- Lastly, click on the 'Head' button in the 'Mapping' window and remove the assignment for the 'Jaw', this is usually incorrect.
+
+![image](https://github.com/user-attachments/assets/a1d2e074-4614-4289-8a7f-f8e5242a1102)
+
 ## Animators & Eyes
 - Add Animator Component to Parent Object
 - On the Parent Object of the Avatar | click 'Add Component' | add 'Basis Avatar'
