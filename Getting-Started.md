@@ -24,6 +24,7 @@ For those wishing to forgo the Git experience
 - Select 'Code' dropdown in the top right of the then Download ZIP.
 - Unpack ZIP to any folder or destination you like.
 - Add the folder as an existing Project in Unity Hub
+
 ![image](https://github.com/user-attachments/assets/15b0e0f3-8ca5-46b2-822b-e04b6d8d9275)
 
 # Resources
