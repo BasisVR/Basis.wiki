@@ -16,7 +16,15 @@ https://unity.com/releases/editor/archive
 As of today the latest compatible version of Unity 6 LTS is **6000.0.29f1**
 
 # Acquiring the Basis framework
+# Git
 You can either directly [clone](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository) the `Long-Term-Support` repository found at https://github.com/dooly123/Basis or [fork](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/fork-a-repo) it to your own local repostiory, and then open the resulting Unity project on your local computer.
+
+## Direct Zip Download
+For those wishing to forgo the Git experience
+- Select 'Code' dropdown in the top right of the then Download ZIP.
+- Unpack ZIP to any folder or destination you like.
+- Add the folder as an existing Project in Unity Hub
+![image](https://github.com/user-attachments/assets/15b0e0f3-8ca5-46b2-822b-e04b6d8d9275)
 
 # Resources
 We have provided instructions for creating your first [Avatar](https://github.com/dooly123/Basis/wiki/Avatar) or [World](https://github.com/dooly123/Basis/wiki/World) compatible with the Basis framework.
