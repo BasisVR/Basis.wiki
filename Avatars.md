@@ -86,7 +86,11 @@ _A new 'Jiggle Strains' dropdown will appear below it, follow the dropdowns unti
 - Load the 'Initialization' scene from 'Assets > Scenes', and then hit Play.
 
 # Uploading Your Avatar
-This Example uses Google Drive
+Basis allows you to load an Avatar AssetBundle from a remote URL location, which is also required for other users in a networked session to also load the assets.
+
+In order to support this, you will need to be able to direct link to a remote location, for this example we will use Google Drive
+
+_(Google Drive supports direct link of files up to 100MB due to their Virus Scanning policy)_
 
 Upload the **Bundle File** & **Meta File** to Google Drive, or any hosting provider that allows direct links to files without login.
 - Create a Folder on your Drive and set its sharing settings to Anyone with the link.
