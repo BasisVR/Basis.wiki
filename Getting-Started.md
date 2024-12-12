@@ -15,6 +15,10 @@ https://docs.unity3d.com/Manual/system-requirements.html
 ## Additional Modules
 - Add "Windows Build Support (IL2CPP)" to project via the "Add modules"
 
+![image](https://github.com/user-attachments/assets/39a92777-b50d-4633-b723-8dbe4cead9c8)
+
+![image](https://github.com/user-attachments/assets/cbe0b13f-40c5-4bdc-97b5-37a32321b228)
+
 # Acquiring the Basis framework
 ## Git
 You can either directly [clone](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository) the `Long-Term-Support` repository found at https://github.com/dooly123/Basis or [fork](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/fork-a-repo) it to your own local repostiory, and then open the resulting Unity project on your local computer.
