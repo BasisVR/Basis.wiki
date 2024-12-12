@@ -16,7 +16,7 @@ https://unity.com/releases/editor/archive
 As of today the latest compatible version of Unity 6 LTS is **6000.0.29f1**
 
 # Acquiring the Basis framework
-# Git
+## Git
 You can either directly [clone](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository) the `Long-Term-Support` repository found at https://github.com/dooly123/Basis or [fork](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/fork-a-repo) it to your own local repostiory, and then open the resulting Unity project on your local computer.
 
 ## Direct Zip Download
