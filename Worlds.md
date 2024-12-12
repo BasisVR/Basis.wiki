@@ -5,7 +5,7 @@
 - Once the Unity Project has loaded, you can now load your Avatar files:
 - Either,
   - Find 'Assets' in the Project hirarchy, inside 'Assets' right click any empty space and select 'Show in Explorer'
-  - Copy in World Files [FBX/Materials/etc]
+  - Copy in your World files [Mesh/Materials/Textures etc]
 - or
   - Import a .unity package containing your files, from the Assets menu, Import Package > Custom Package
 - Bring back the Unity window and allow the import process to finish
