@@ -32,8 +32,8 @@
 ![image](https://github.com/user-attachments/assets/a1d2e074-4614-4289-8a7f-f8e5242a1102)
 
 ## Animators & Eyes
-- Add Animator Component to Parent Object
-- On the Parent Object of the Avatar | click 'Add Component' | add 'Basis Avatar'
+- The steps above should automatically add an Animator componnent to your Avatar prefab when you pull it in to the Scene.
+- On the Parent gameObject of the Avatar | click 'Add Component' | add 'Basis Avatar'
 
 _If you're struggling to find the view ball or indicator for the Eye Position follow these steps:_
 
