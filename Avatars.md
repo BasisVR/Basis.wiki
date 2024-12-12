@@ -49,7 +49,7 @@ _You should now see a green Gizmo for your eyes, move this up between your eyes,
 - Avatar Name
 - Avatar Description
 
-## Jiggles
+## Jiggles (Optional)
 **To add Jiggle Physics:**
 
 _At the very bottom of 'Basis Avatar' you will find 'jiggle configuration'_
@@ -59,13 +59,31 @@ _A new 'Jiggle Strains' dropdown will appear below it, follow the dropdowns unti
 
 - Ensure to add a 'Root Transform'
 
-Once this is all complete, you should be ready to click 'Create Avatar Bundle'.
-If all has been done correctly, you should be prompted with a folder, with 3 files:
+## Eye & Face Tracking (optional)
+***Integrating VRCFT to drive bone rotation via OSC:***
 
-**Bundle File**<br>
-**Meta File**<br>
-&<br>
-_dontuploadmepassword_ - Thanks Dooly
+<This section will cover usage of Hai's instructions later on>
+
+## Build the AssetBundle
+- Choose from the 'Basis' drop-down menu, the 'Build AssetBundle From Scene' option.
+
+![image](https://github.com/user-attachments/assets/2262e3ba-2188-445d-9763-cbebd12b4e1f)
+
+- The results will be opened automatically as shown below.
+
+![image](https://github.com/user-attachments/assets/c4d22f17-5ebd-448e-a9d3-9aa5dec89ba7)
+
+## Test the Avatar
+- Once the AssetBundle has been created then you can load this via the 'BootManager' prefab found at 'Assets > Prefabs > Boot'.
+
+![image](https://github.com/user-attachments/assets/109741ec-3086-4479-8824-3c9f165acac4)
+
+- You can place the location of the new AssetBunndle under the 'Meta URL' & 'Bundle URL' fields, along with the 'Unlock Password' provided in the 'dontuploadmepassword.txt' file generated at in the '/AssetBundles/' directory.
+- Make sure to tick 'Is Local' if the file is not a URL.
+
+![image](https://github.com/user-attachments/assets/ad62077e-5b0b-4bd4-b8f5-e814dd97a80c)
+
+- Load the 'Initialization' scene from 'Assets > Scenes', and then hit Play.
 
 # Uploading Your Avatar
 This Example uses Google Drive
