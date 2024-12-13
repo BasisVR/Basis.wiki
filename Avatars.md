@@ -31,7 +31,18 @@
 
 ![image](https://github.com/user-attachments/assets/a1d2e074-4614-4289-8a7f-f8e5242a1102)
 
-## Animators & Eyes
+## Skinned Mesh Setup
+- There are currently no requirements to name your Avatar's Skinned Mesh as 'Body' or other variantion used on Virtual Platforms.
+- If you have multiple skinned meshes, consider pinning them to all use the same reference point on the body, for inheriting light probes in the scene. You can do this by assigning a bone from the Armature (Usually Hips)it to the 'Anchor Override' field.
+
+![image](https://github.com/user-attachments/assets/22cd021c-58d0-4c66-a4bd-b07648d533ec)
+
+- Another consideration for Avatars with multiple Skinned Meshes, is when different bounding box sizes cause individual meshes to pop in and out, whilst the rest of the Avatar is visible to remote viewers.
+- You can coverride the Center X,Y,Z & Extent X,Y,Z values in the section named 'Bounds' at the top of the Skinned Mesh Renderer component, usually it is a good idea to set this the same across the separate Skinnned Meshes.
+
+![image](https://github.com/user-attachments/assets/59d92a67-2374-4a47-a76c-fa82ee486777)
+
+## Basis Avatar Setup
 - The steps above should automatically add an Animator componnent to your Avatar prefab when you pull it in to the Scene.
 - On the Parent gameObject of the Avatar | click 'Add Component' | add 'Basis Avatar'
 
@@ -63,6 +74,9 @@ _A new 'Jiggle Strains' dropdown will appear below it, follow the dropdowns unti
 ***Integrating VRCFT to drive bone rotation via OSC:***
 
 <This section will cover usage of Hai's instructions later on>
+
+## Avoid Duplicate gameObjects
+- Ensure that there are **NO** duplicate named gameObjects within the hierarchy of your avatar, including armature, as this will cause your avatar to fail to load after building the AssetBundle
 
 ## Build the AssetBundle
 - Choose from the 'Basis' drop-down menu, the 'Build AssetBundle From Scene' option.
