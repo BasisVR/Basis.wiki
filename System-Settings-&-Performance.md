@@ -1,0 +1,1 @@
+initial draft of a page to explain the in-game configuration, what they do and draw attention to performance considerations that users may wish to tweak.
