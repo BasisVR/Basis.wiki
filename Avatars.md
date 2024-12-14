@@ -135,3 +135,10 @@ Paste your **SUPER SECRET ENCRYPTED PASSWORD** into the Password field.
 
 Load!
 🥱
+
+# Remove Avatars
+By default Basis will save the details of Avatars added through the game menu for convenience. After a while this can grow the avatar list or keep old Avatar information, which may not be desirable. To remove this, you can do the following:
+
+- Delete `%appdata%\..\LocalLow\Basis Unity\Basis Unity\VerySafePasswordStore.json`
+
+When you start the game after this step the previously stored Avatars will now be gone.
