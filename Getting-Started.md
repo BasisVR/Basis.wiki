@@ -32,6 +32,6 @@ For those wishing to forgo the Git experience
 ![image](https://github.com/user-attachments/assets/15b0e0f3-8ca5-46b2-822b-e04b6d8d9275)
 
 # Resources
-We have provided instructions for creating your first [Avatar](https://github.com/dooly123/Basis/wiki/Avatar) or [World](https://github.com/dooly123/Basis/wiki/World) compatible with the Basis framework.
+We have provided instructions for creating your first [Avatar](https://github.com/dooly123/Basis/wiki/Avatars) or [World](https://github.com/dooly123/Basis/wiki/Worlds) compatible with the Basis framework.
 
 Please join the [Basis Discord](https://discord.gg/F35u3cUMqt) and join a community of developers and hobbyists to help you on your way!
