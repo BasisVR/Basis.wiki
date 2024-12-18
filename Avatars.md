@@ -43,7 +43,7 @@
 ![image](https://github.com/user-attachments/assets/59d92a67-2374-4a47-a76c-fa82ee486777)
 
 ## Basis Avatar Setup
-- The steps above should automatically add an Animator componnent to your Avatar prefab when you pull it in to the Scene.
+- The steps above should automatically add an Animator component to your Avatar prefab when you pull it in to the Scene.
 - On the Parent gameObject of the Avatar | click 'Add Component' | add 'Basis Avatar'
 
 _If you're struggling to find the view ball or indicator for the Eye Position follow these steps:_
