@@ -1,6 +1,6 @@
 Welcome to the Basis wiki!
 
-This page will help provide the mininum required things to do, in order to get a Basis project up and running, including how-to guides for creating Avatars and World asset bundles.
+This page will help provide the minimum required steps, in order to get a Basis project up and running, including how-to guides for creating Avatars and World asset bundles.
 
 # Current System Requirements
 https://docs.unity3d.com/Manual/system-requirements.html
