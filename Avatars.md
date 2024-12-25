@@ -79,11 +79,11 @@ _A new 'Jiggle Strains' dropdown will appear below it, follow the dropdowns unti
 - Ensure that there are **NO** duplicate named gameObjects within the hierarchy of your avatar, including armature, as this will cause your avatar to fail to load after building the AssetBundle
 
 ## Build the AssetBundle
-- Choose from the 'Basis' drop-down menu, the 'Build AssetBundle From Scene' option.
+- Navigate to the bottom of the Basis Avatar component on your Avatar prefab and select the 'Create Avatar Bundle' button.
 
-![image](https://github.com/user-attachments/assets/2262e3ba-2188-445d-9763-cbebd12b4e1f)
+![image](https://github.com/user-attachments/assets/d1a13fff-945e-4fa6-821b-950ef10eeda9)
 
-- The results will be opened automatically as shown below.
+- The results will created under the AssetBundle directory in your project as shown below.
 
 ![image](https://github.com/user-attachments/assets/c4d22f17-5ebd-448e-a9d3-9aa5dec89ba7)
 
