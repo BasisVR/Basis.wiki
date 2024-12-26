@@ -37,8 +37,8 @@
 
 ![image](https://github.com/user-attachments/assets/22cd021c-58d0-4c66-a4bd-b07648d533ec)
 
-- Another consideration for Avatars with multiple Skinned Meshes, is when different bounding box sizes cause individual meshes to pop in and out, whilst the rest of the Avatar is visible to remote viewers.
-- You can coverride the Center X,Y,Z & Extent X,Y,Z values in the section named 'Bounds' at the top of the Skinned Mesh Renderer component, usually it is a good idea to set this the same across the separate Skinnned Meshes.
+- Another consideration for Avatars with multiple Skinned Meshes, is when different bounding box sizes cause individual meshes to pop in and out, whilst the rest of the Avatar is visible to remote viewers, due to frustrum culling.
+- You can override the Center X,Y,Z & Extent X,Y,Z values in the section named 'Bounds' at the top of the Skinned Mesh Renderer component, usually it is a good idea to set this the same across the separate Skinnned Meshes.
 
 ![image](https://github.com/user-attachments/assets/59d92a67-2374-4a47-a76c-fa82ee486777)
 
