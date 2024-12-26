@@ -73,7 +73,7 @@ _A new 'Jiggle Strains' dropdown will appear below it, follow the dropdowns unti
 ## Eye & Face Tracking (optional)
 ***Integrating VRCFT to drive bone rotation via OSC:***
 
-<This section will cover usage of Hai's instructions later on>
+Hai has prepared a fantastic guide which can be found [here](https://docs.hai-vr.dev/docs/basis/avatar-customization/face-tracking) if you would like to add Eye and Face Tracking capability to your Avatar for use in Basis.
 
 ## Avoid Duplicate gameObjects
 - Ensure that there are **NO** duplicate named gameObjects within the hierarchy of your avatar, including armature, as this will cause your avatar to fail to load after building the AssetBundle
