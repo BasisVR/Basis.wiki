@@ -44,6 +44,7 @@
 
 ## Basis Avatar Setup
 - The steps above should automatically add an Avatar mapping component to your Avatar prefab when you pull it in to the Scene.
+
 ![image](https://github.com/user-attachments/assets/9d961dad-0407-45c7-b459-04bac05632d2)
 
 - _You MUST leave the Controller field empty otherwise there may be undesirable results when building your assetbundle._
