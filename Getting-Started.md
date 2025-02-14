@@ -10,14 +10,16 @@ https://docs.unity3d.com/Manual/system-requirements.html
 - Standalone - https://unity.com/releases/editor/archive
 
 ## Compatible Unity Versions
-- As of the last edit to the wiki the latest compatible version of Unity 6 LTS is **6000.0.33f1**
+- As of the last edit to the wiki the latest compatible version of Unity 6 LTS for the lts branch is **6000.0.33f1** and for the main branch **6000.0.37f1**
 
 ## Additional Modules
 - Add "Windows Build Support (IL2CPP)" to project via the "Add modules"
 
 ![image](https://github.com/user-attachments/assets/39a92777-b50d-4633-b723-8dbe4cead9c8)
+![image](https://github.com/user-attachments/assets/57721245-b471-499e-8006-88f4b4af598c)
+![image](https://github.com/user-attachments/assets/10e01e71-209d-46e7-ac2e-5fc8a7a76418)
 
-![image](https://github.com/user-attachments/assets/cbe0b13f-40c5-4bdc-97b5-37a32321b228)
+Once both build modules are select, press Continue at the bottom of the window
 
 # Acquiring the Basis framework
 ## Git
