@@ -13,7 +13,8 @@ https://docs.unity3d.com/Manual/system-requirements.html
 - As of the last edit to the wiki the latest compatible version of Unity 6 LTS for the BasisVR lts branch is **6000.0.33f1** and for the BasisVR main branch **6000.0.37f1**
 
 ## Additional Modules
-- Add "Windows Build Support (IL2CPP)" to project via the "Add modules"
+- Add "Android Build Support" to project via the "Add modules" window
+- Add "Windows Build Support (IL2CPP)" to project via the "Add modules" window
 
 ![image](https://github.com/user-attachments/assets/39a92777-b50d-4633-b723-8dbe4cead9c8)
 ![image](https://github.com/user-attachments/assets/57721245-b471-499e-8006-88f4b4af598c)
