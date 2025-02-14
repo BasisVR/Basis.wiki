@@ -10,7 +10,7 @@ https://docs.unity3d.com/Manual/system-requirements.html
 - Standalone - https://unity.com/releases/editor/archive
 
 ## Compatible Unity Versions
-- As of the last edit to the wiki the latest compatible version of Unity 6 LTS for the lts branch is **6000.0.33f1** and for the main branch **6000.0.37f1**
+- As of the last edit to the wiki the latest compatible version of Unity 6 LTS for the BasisVR lts branch is **6000.0.33f1** and for the BasisVR main branch **6000.0.37f1**
 
 ## Additional Modules
 - Add "Windows Build Support (IL2CPP)" to project via the "Add modules"
